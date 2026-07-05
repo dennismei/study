@@ -3,7 +3,7 @@
 
 # JetBrains IDEs (IntelliJ/WebStorm)
 .idea/
-.iml
+*.iml
 
 # Node
 **/node_modules/
