@@ -1,0 +1,15 @@
+# macOS
+.DS_Store
+
+# JetBrains IDEs (IntelliJ/WebStorm)
+.idea/
+.iml
+
+# Node
+**/node_modules/
+
+# Angular
+**/.angular/
+
+# Logs
+*.log
