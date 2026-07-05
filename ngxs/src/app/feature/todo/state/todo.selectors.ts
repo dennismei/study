@@ -1,12 +1,17 @@
 import { TodoState } from './todo.state';
-import { Selector } from '@ngxs/store';
+import {createPropertySelectors, Selector} from '@ngxs/store';
 import { TodoStateModel } from './todo.state.model';
 import { TodoModel } from '../model/todo.model';
 
-// We can outsource our selectors from the store to a dedicated file such as this one.
+// State Selectors expose or derive data from the State
+// Selectors can be outsourced to a dedicated selector file such as this one.
 export class TodoSelectors {
-  // Consumers can use this method to read the state.
-  // Selectors in select files need to be provided with the state in question.
+
+  // createPropertySelectors maps state properties to reduce boilerplate.
+  static getSlices = createPropertySelectors<TodoStateModel>(TodoState);
+
+  // Use selectors to expose or derive values from the state.
+  // The @Selector decorator specifies which state is passed to this method.
   @Selector([TodoState])
   static todos(state: TodoStateModel) {
     return state.todos;
@@ -14,7 +19,6 @@ export class TodoSelectors {
 
   // Selectors can accept other selectors as wel as arguments.
   @Selector([TodoSelectors.todos])
-  // Do keep in mind to adjust method argument to the argument selectors return type.
   static completed(todos: TodoModel[]) {
     return todos.filter(todo => todo.done);
   }
