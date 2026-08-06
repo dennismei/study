@@ -12,7 +12,7 @@ Extend existing pattern matching feature for the Record class.
 
 ## [JEP 441](https://openjdk.org/jeps/441): Pattern Matching for switch
 
-
+Extend switch statement with pattern matching.
 
 ## [JEP 444](https://openjdk.org/jeps/444): Virtual Threads
 
