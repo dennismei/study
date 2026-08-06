@@ -1,5 +1,22 @@
-- project description
-- pattern matching for switch
-- record type
-- sealed type
-- virtual threads
+# Modern Java features (JDK 21)
+
+## [JEP 430](https://openjdk.org/jeps/430): String Templates
+
+Enhance String literals by providing the possibility to embed expression into them.
+
+NOTE: As of Java 23 and newer versions, JEP 430 has been withdrawn because of the unusual syntax after multiple previews.
+
+## [JEP 441](https://openjdk.org/jeps/441): Pattern Matching for switch
+
+
+
+## [JEP 440](https://openjdk.org/jeps/440): Record Patterns
+
+
+
+## [JEP 444](https://openjdk.org/jeps/444): Virtual Threads
+
+
+## Other resources
+
+[Bealdung: New Features in Java 21](https://www.baeldung.com/java-lts-21-new-features)
