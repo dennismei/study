@@ -1,15 +1,27 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        // Records are a lightweight class used to create a compact data carrying object
+        // They require only type and name fields, see TodoRecord.java
+        // In many cases, records are immutable, meaning the state does nog change after creation
+        TodoRecord record1 = new TodoRecord(
+                "First Todo",
+                "Access fields right away without casting it to a a class type first",
+                false
+        );
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        isSameType(record1);
+    }
+
+    public static void isSameType(Object object) {
+        if (object instanceof TodoRecord(String title, String description, boolean done)) {
+            System.out.println("Same type!");
+            System.out.println(description);
+
+            // Previous method forced users to cast the object first and then access the fields
+            // TodoRecord todoRecord = (TodoRecord) object;
+            // System.out.println(todoRecord.description());
+        } else {
+            System.out.println("Different type!");
         }
     }
 }
