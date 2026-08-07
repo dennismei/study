@@ -16,6 +16,7 @@ Extend switch statement with pattern matching.
 
 ## [JEP 444](https://openjdk.org/jeps/444): Virtual Threads
 
+Introduction of Virtual Threads, introducing JVM managed threads rather than the OS'
 
 ## Other resources
 
