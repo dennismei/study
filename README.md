@@ -6,35 +6,13 @@ Each project serves as a practical reference that I can revisit in the future.
 
 ---
 
-## Repository Structure
+# Current Projects
 
-Every topic lives in its own directory and is self-contained. This allows each project to manage its own dependencies, configuration, and tooling without affecting other study projects.
+| Project            | Description                                    | Status              |
+|--------------------|------------------------------------------------|---------------------|
+| `ngxs`             | Learning state management with NGXS in Angular | ![Complete](https://img.shields.io/badge/status-complete-brightgreen?style=flat-square)    |
+| `java 21 features` | Modern Java features                           | ![In Progress](https://img.shields.io/badge/status-in%20progress-orange?style=flat-square) |
 
-```text
-study/
-├── ngxs/
-├── angular-signals/
-├── rxjs/
-├── typescript/
-└── ...
-```
-
-Projects typically contain:
-
-- Practical implementations
-- Notes and comments explaining concepts
-- Small experiments and proof of concepts
-- Best practices where applicable
-
-The intention is to keep projects focused and easy to understand rather than feature complete.
-
----
-
-## Current Projects
-
-| Project | Description | Status |
-|---------|-------------|--------|
-| `ngxs` | Learning state management with NGXS in Angular | ![In Progress](https://img.shields.io/badge/status-in%20progress-orange) |
 
 ![Complete](https://img.shields.io/badge/status-complete-brightgreen?style=flat-square)
 
