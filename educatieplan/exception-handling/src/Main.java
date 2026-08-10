@@ -18,6 +18,8 @@ public class Main {
         }
     }
 
+    // thrown exception handling can be outsourced to method caller
+    // private static void handledPrinter(int[] numbers) throws Exception {
     private static void handledPrinter(int[] numbers) {
         System.out.println("calling handledPrinter...\n");
         try {
@@ -28,6 +30,8 @@ public class Main {
             // Exceptions will be handled accordingly when thrown
             System.out.println("Failed to print number.");
             System.out.printf("Caught exception: %s.\n", exception.getMessage());
+        // catching is stackable:
+        // } catch (AnotherException exception) {
         } finally {
             System.out.println("Finally block will always execute.");
         }
