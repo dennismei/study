@@ -1,5 +1,9 @@
 package entity;
 
+/*
+Entities are the business object of an application,
+they are the least likely to change when an external change happens.
+*/
 public class User {
     public static final int MIN_USERNAME_LENGTH = 5;
     public static final int MAX_USERNAME_LENGTH = 20;
@@ -18,6 +22,9 @@ public class User {
         this.password = password;
     }
 
+    /*
+    Entities encapsulate the highest level business rules
+     */
     public boolean validUsername(String username) {
         return this.username.length() > MIN_USERNAME_LENGTH && this.username.length() < MAX_USERNAME_LENGTH;
     }
