@@ -22,8 +22,8 @@ public class User {
         this.password = password;
     }
 
-    /*
-    Entities encapsulate the highest level business rules
+    /**
+     * Entities encapsulate the highest level business rules
      */
     public boolean validUsername(String username) {
         return this.username.length() > MIN_USERNAME_LENGTH && this.username.length() < MAX_USERNAME_LENGTH;
