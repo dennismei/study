@@ -1,9 +1,9 @@
 package entity;
 
-/*
-Entities are the business object of an application,
-they are the least likely to change when an external change happens.
-*/
+/**
+ * Entities are the business object of an application,
+ * they are the least likely to change when an external change happens.
+ */
 public class User {
     public static final int MIN_USERNAME_LENGTH = 5;
     public static final int MAX_USERNAME_LENGTH = 20;
