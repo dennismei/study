@@ -2,12 +2,10 @@ package usecase.model;
 
 public class CreateUserResponse {
     private String username;
-    private String password;
     private String email;
 
-    public CreateUserResponse(String username, String password, String email) {
+    public CreateUserResponse(String username, String email) {
         this.username = username;
-        this.password = password;
         this.email = email;
     }
 
@@ -17,14 +15,6 @@ public class CreateUserResponse {
 
     public void setUsername(String username) {
         this.username = username;
-    }
-
-    public String getPassword() {
-        return password;
-    }
-
-    public void setPassword(String password) {
-        this.password = password;
     }
 
     public String getEmail() {

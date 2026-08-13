@@ -18,6 +18,6 @@ The business rules (entity) are distinguishable from the system rules (usecase) 
 
 ### Level 3: usecase
 
-
+The use case layer is where services sit, it should only serve as an gateway to and from the entity layer, orchestration the flow of the data being passed.
 
 ### Level 2: adapter

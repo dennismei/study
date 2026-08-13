@@ -1,7 +1,6 @@
 package usecase.port;
 
-import usecase.model.CreateUserRequest;
-import usecase.model.CreateUserResponse;
+import entity.User;
 
 /**
  * We define this interface in the usecase layer, so the outer
@@ -10,5 +9,5 @@ import usecase.model.CreateUserResponse;
  * a database exists.
  */
 public interface UserGateway {
-    CreateUserResponse createUser(CreateUserRequest request);
+    User createUser(User user);
 }
